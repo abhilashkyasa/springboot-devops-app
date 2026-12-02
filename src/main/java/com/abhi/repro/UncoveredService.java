@@ -66,4 +66,13 @@ public class UncoveredService {
         }
         return "F";
     }
+public int h(int x) {
+    if (x > 100) {
+        return x / 2;
+    }
+    if (x < -100) {
+        return x * -2;
+    }
+    return x + 1;
+}
 }
